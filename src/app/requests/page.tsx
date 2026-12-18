@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
 
 interface CertificateRequest {
   id: number;
@@ -118,13 +119,22 @@ export default function RequestsPage() {
     <div className="min-h-screen bg-slate-50 py-10 px-4 sm:px-6 lg:px-8 font-sans">
       <div className="max-w-6xl mx-auto space-y-8">
         {/* Header */}
-        <div className="bg-gradient-to-r from-indigo-600 to-blue-600 rounded-2xl p-6 sm:p-8 text-white shadow-lg">
-          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
-            ระบบยื่นคำร้องขอใบรับรองนักศึกษา
-          </h1>
-          <p className="mt-2 text-indigo-100 text-sm sm:text-base">
-            แบบฟอร์มออนไลน์สำหรับการให้บริการภายในมหาวิทยาลัย (W06 Next.js API + MySQL)
-          </p>
+        <div className="bg-gradient-to-r from-indigo-600 to-blue-600 rounded-2xl p-6 sm:p-8 text-white shadow-lg flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
+              ระบบยื่นคำร้องขอใบรับรองนักศึกษา
+            </h1>
+            <p className="mt-2 text-indigo-100 text-sm sm:text-base">
+              แบบฟอร์มออนไลน์สำหรับการให้บริการภายในมหาวิทยาลัย (W06 Next.js API + MySQL)
+            </p>
+          </div>
+
+          <Link
+            href="/"
+            className="bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white font-medium px-4 py-2.5 rounded-xl text-sm transition text-center whitespace-nowrap"
+          >
+            ← กลับหน้าหลัก
+          </Link>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
